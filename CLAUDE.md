@@ -5,6 +5,8 @@
 可以同时给出一件事的多个角度的解读
 全书以一个假想的 AI 研究员->研究小组组长（4~5人）-> 两级组织 lead -> 三级组织高级lead 的成长顺序来组织
 文件组织是 index.md + chapter1.md + ...
+不写代码。
+提供 rule-of-thumb。
 
 ## Audience
 AI 行业从业者
